@@ -16,4 +16,4 @@
 | 6 |  |  |
 | 10 |  |  |
 | 13 | Lana Ebrahim | Implemented M1 Authentication, M4 Orders, and M5 Admin.Worked continuously for 4 days, tested all three modules successfully and pushed the changes to GitHub |
-| 13 | Aya Mohanad | Implemented M2 Catalog module (modules/m2_catalog/handler.php) for products listing, filtering, product details, and categories. | 
+| 13 | Aya Mohanad | Implemented M2 Catalog module (modules/m2_catalog/handler.php) for products listing, filtering, product details, and categories . | 
